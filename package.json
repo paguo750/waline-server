@@ -4,7 +4,6 @@
   "private": true,
   "main": "index.js",
   "dependencies": {
-    "@waline/vercel": "1.40.0",
-    "pg": "^8.13.1"
+    "@waline/vercel": "1.40.0"
   }
 }
